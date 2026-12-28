@@ -1,0 +1,6 @@
+{
+  "name": "Clearpile",
+  "description": "Snap a photo of any overwhelming pile and turn it into calm, single-item organizing steps built for ADHD and OCD minds.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
